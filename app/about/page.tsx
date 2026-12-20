@@ -51,63 +51,41 @@ export default function AboutPage() {
 
           <div className="grid gap-12 md:grid-cols-2">
             <div>
-              <h2 className="mb-6 text-3xl font-bold text-white">Our Story</h2>
+              <h2 className="mb-6 text-3xl font-bold text-white">My Story</h2>
               <div className="space-y-4 text-gray-400">
+                <p>Shokolatte started in 2016.</p>
                 <p>
-                  Barista Blueprint was founded in 2015 by Maria Alvarez, a
-                  passionate coffee professional with over 15 years of
-                  experience in the specialty coffee industry. After working as
-                  a barista, café manager, and coffee consultant, Maria
-                  recognized a gap in the market for high-quality, hands-on
-                  coffee training.
+                  I met my mentor while working as a barista. Without his
+                  guidance, I wouldn't be where I am today. I believe that who
+                  you learn from shapes your skills and passion more than how
+                  long you've been making coffee.
                 </p>
                 <p>
-                  What began as small workshops for local café staff quickly
-                  grew into a comprehensive training center offering courses for
-                  everyone from home enthusiasts to professional baristas and
-                  café owners.
+                  Over the years, I've worked as a café manager, a company
+                  barista trainer, and have trained countless baristas. I also
+                  traveled to New Zealand to train at La Marzocco, one of the
+                  world's leading espresso machine makers.
                 </p>
                 <p>
-                  Today, Barista Blueprint has trained over 2,000 students from
-                  around the world, helping them develop their skills and
-                  passion for exceptional coffee. Our alumni have gone on to win
-                  barista competitions, open successful cafés, and transform the
-                  coffee culture in their communities.
-                </p>
-                <p>
-                  We believe that great coffee is a craft that combines science,
-                  art, and passion. Our courses are designed to give you the
-                  knowledge and practical skills needed to master this craft,
-                  whether you're making coffee at home or pursuing a career in
-                  the industry.
+                  Great coffee is built on passion, precision, and the right
+                  guidance, and I'm excited to share that journey with you.
                 </p>
               </div>
 
               <h3 className="mb-4 mt-8 text-2xl font-bold text-white">
-                Our Mission
+                My Mission
               </h3>
               <p className="mb-8 text-gray-400">
-                Our mission is to elevate coffee culture through education,
-                making specialty coffee more accessible and enjoyable for
-                everyone. We're committed to sharing knowledge, fostering
-                community, and promoting sustainable practices throughout the
-                coffee supply chain.
+                My mission is simple: to pass on real-world, hands-on skills
+                that help you grow with confidence, whether you're just
+                starting out or refining your craft.
               </p>
-
-              <h3 className="mb-4 text-2xl font-bold text-white">Our Values</h3>
-              <ul className="mb-8 list-inside list-disc space-y-2 text-gray-400">
-                <li>Excellence in everything we do</li>
-                <li>Continuous learning and improvement</li>
-                <li>Respect for coffee producers and the environment</li>
-                <li>Inclusivity and accessibility in coffee education</li>
-                <li>Community and connection through shared passion</li>
-              </ul>
             </div>
 
             <div className="space-y-8">
               <img
-                src="/instructor.png"
-                alt="Maria Alvarez, Founder"
+                src="/la_marzocco.jpeg"
+                alt="La Marzocco espresso machine on a café counter"
                 className="w-full rounded-lg object-cover shadow-lg"
               />
             </div>
