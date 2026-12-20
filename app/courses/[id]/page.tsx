@@ -97,6 +97,9 @@ export default async function CoursePage({
 
           <div className="grid gap-12 md:grid-cols-3">
             <div className="md:col-span-2">
+              <p className="mb-6 text-gray-300">
+                This training is not running right now.
+              </p>
               <h2 className="mb-6 text-3xl font-bold text-white">
                 Course Overview
               </h2>
@@ -108,11 +111,6 @@ export default async function CoursePage({
                   craft. Whether you're a beginner or looking to refine your
                   existing skills, this course offers valuable insights and
                   hands-on practice.
-                </p>
-                <p>
-                  Our experienced instructors will guide you through each step
-                  of the process, providing personalized feedback and ensuring
-                  you master every technique.
                 </p>
               </div>
 
@@ -129,61 +127,25 @@ export default async function CoursePage({
                 <li>Troubleshooting common issues and challenges</li>
                 <li>How to continue developing your skills after the course</li>
               </ul>
-
-              <h3 className="mb-4 text-2xl font-bold text-white">
-                Course Details
-              </h3>
-              <div className="mb-8 grid gap-4 sm:grid-cols-2">
-                <div className="rounded-lg bg-gray-900 p-4">
-                  <h4 className="mb-2 font-bold text-amber-400">Duration</h4>
-                  <p className="text-gray-400">4 weeks (16 hours total)</p>
-                </div>
-                <div className="rounded-lg bg-gray-900 p-4">
-                  <h4 className="mb-2 font-bold text-amber-400">Skill Level</h4>
-                  <p className="text-gray-400">Beginner to Intermediate</p>
-                </div>
-                <div className="rounded-lg bg-gray-900 p-4">
-                  <h4 className="mb-2 font-bold text-amber-400">Class Size</h4>
-                  <p className="text-gray-400">Maximum 8 students</p>
-                </div>
-                <div className="rounded-lg bg-gray-900 p-4">
-                  <h4 className="mb-2 font-bold text-amber-400">Materials</h4>
-                  <p className="text-gray-400">All equipment provided</p>
-                </div>
-              </div>
             </div>
 
             <div>
               <div className="sticky top-8 rounded-lg bg-gray-900 p-6 shadow-lg">
                 <h3 className="mb-4 text-2xl font-bold text-white">
-                  Course Enrollment
+                  Join the Waitlist
                 </h3>
-                <div className="mb-6 flex items-center justify-between border-b border-gray-800 pb-4">
-                  <span className="text-gray-400">Course Price:</span>
-                  <span className="text-2xl font-bold text-amber-400">
-                    ${course.price}
-                  </span>
-                </div>
-                <div className="mb-6 space-y-4">
-                  <div className="flex items-center gap-2 text-gray-400">
-                    ✅ Professional certification
-                  </div>
-                  <div className="flex items-center gap-2 text-gray-400">
-                    ✅ Small class sizes
-                  </div>
-                  <div className="flex items-center gap-2 text-gray-400">
-                    ✅ Hands-on practice
-                  </div>
-                  <div className="flex items-center gap-2 text-gray-400">
-                    ✅ Expert instructors
-                  </div>
-                </div>
-                <Button className="w-full bg-amber-400 text-gray-900 hover:bg-amber-500">
-                  Enroll Now
-                </Button>
-                <p className="mt-4 text-center text-sm text-gray-500">
-                  Next class starts on May 15, 2023
+                <p className="mb-6 text-gray-400">
+                  Leave your email if you'd like to take this training. This is
+                  not a booking.
                 </p>
+                <Button
+                  asChild
+                  className="w-full bg-amber-400 text-gray-900 hover:bg-amber-500"
+                >
+                  <Link href={`/interest?course=${course.id}`}>
+                    Join the Waitlist
+                  </Link>
+                </Button>
               </div>
             </div>
           </div>

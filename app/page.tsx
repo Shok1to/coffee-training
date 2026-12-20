@@ -138,6 +138,16 @@ export default function Home() {
                 Hands-On Coffee Training
               </h2>
               <div className="mx-auto mt-4 h-1 w-16 bg-amber-400"></div>
+              <p className="mx-auto mt-6 max-w-2xl text-gray-400">
+                I'm not running any training right now, but you can join the
+                waitlist if you're interested.
+              </p>
+              <Button
+                asChild
+                className="mt-6 bg-amber-400 text-gray-900 hover:bg-amber-500"
+              >
+                <Link href="/interest">Join the Waitlist</Link>
+              </Button>
             </div>
             <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
               {courses.map((course) => (
@@ -159,9 +169,6 @@ export default function Home() {
                     </h3>
                     <p className="mb-4 text-gray-400">{course.description}</p>
                     <div className="flex items-center justify-between">
-                      <span className="text-lg font-bold text-amber-400">
-                        ${course.price}
-                      </span>
                       <Link href={`/courses/${course.id}`}>
                         <Button
                           variant="outline"
@@ -466,16 +473,15 @@ export default function Home() {
                   <p>
                     Email:{" "}
                     <a
-                      href="mailto:info@shokolatte.com"
+                      href="mailto:info@shokolatte.ca"
                       className="text-yellow-400 hover:underline"
                     >
-                      info@shokolatte.com
+                      info@shokolatte.ca
                     </a>
                   </p>
                   <p className="mt-4 text-sm text-gray-400 italic">
-                    I currently offer barista training at partner cafes and
-                    client locations. I’m also open to freelance web projects —
-                    especially in the coffee space.
+                    I'm not running any training right now. I'm open to
+                    freelance web projects — especially in the coffee space.
                   </p>
                   <p className="mt-2 text-sm text-gray-400 italic">
                     Let’s connect to talk training, collaboration, or your
